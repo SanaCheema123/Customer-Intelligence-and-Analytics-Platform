@@ -1,4 +1,5 @@
 # 📊 Customer Intelligence and Analytics Platform
+[screen-capture (2).webm](https://github.com/user-attachments/assets/e0af980f-a2b3-4d2d-9a9f-bea74d4e3955)
 
 ## Project Overview
 
